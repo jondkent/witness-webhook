@@ -4,7 +4,7 @@ go 1.25.0
 
 require (
 	github.com/gorilla/mux v1.8.1
-	github.com/in-toto/go-witness v0.9.2
+	github.com/in-toto/go-witness v0.6.1-0.20240925190500-6a3cfea74646
 	gopkg.in/yaml.v3 v3.0.1
 )
 
